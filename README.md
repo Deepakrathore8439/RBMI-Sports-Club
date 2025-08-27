@@ -68,3 +68,55 @@ This section has moved here: [https://facebook.github.io/create-react-app/docs/d
 ### `npm run build` fails to minify
 
 This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+# Sports Management System — Register Page
+
+A production-ready React component for a registration page with:
+- First/Last Name
+- Email ID
+- Mobile No.
+- Role selection (User / Player / Coach)
+- OTP verification (mocked on frontend for demo)
+- Password + Confirm Password with strength meter
+- Client-side validation and accessible markup
+
+## Files
+- `src/components/Register.jsx` — main React component
+- `src/components/Styles/Register.css` — styles (imported by component)
+- `src/components/utils/Validators.js` — reusable validators
+- `src/components/service/otpService.js` — mocked OTP sender/verifier (console logs OTP)
+
+## Quick Use (in your React app)
+1. Copy the `src` files into your project (e.g., `src/components/Register.jsx`, etc.).
+2. Import and render:
+```jsx
+import Register from "./src/components/Register";
+function App(){ return <Register />; }
+export default App;
+```
+3. Ensure CSS is imported: `import "./src/components/Styles/Register.css";`
+
+## Notes
+- OTP is simulated. In production, replace `otpService.js` with real API calls to your backend.
+- Never store plaintext passwords. Send to backend over HTTPS and hash on server.
+- Mobile validation accepts 10–15 digits to support multiple countries.
+
+## Standalone Test (without build tools)
+Use any modern React setup. If you need a pure HTML test, you can embed with React from CDN + Babel, but for brevity this repo focuses on module imports.
+
