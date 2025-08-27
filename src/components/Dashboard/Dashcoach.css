@@ -1,0 +1,777 @@
+/* src/App.css */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    position: sticky;
+
+}
+
+:root {
+  --primarydash: #1e3a8a;
+  --primary-lightdash: #3b82f6;
+  --secondarydash: #dc2626;
+  --darkdash: #1f2937;
+  --darkerdash: #111827;
+  --lightdash: #f3f4f6;
+  --lighterdash: #f9fafb;
+  --graydash: #6b7280;
+  --successdash: #10b981;
+  --warningdash: #f59e0b;
+  --dangerdash: #ef4444;
+  --borderdash: #e5e7eb;
+  --shadowdash: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+}
+
+body {
+  background-color: #f0f2f5;
+  color: var(--darkdash);
+  overflow-x: hidden;
+}
+
+.appdash {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+    position: sticky;
+
+}
+
+/* Header Styles */
+.headerdash {
+  background-color: white;
+  padding: 0.8rem 2rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: var(--shadowdash);
+  border-bottom: 1px solid var(--borderdash);
+  z-index: 100;
+}
+
+.header-leftdash {
+  display: flex;
+  align-items: center;
+}
+
+.logodash {
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+}
+
+.logo-icondash {
+  font-size: 1.8rem;
+}
+
+.logodash h1 {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--primarydash);
+}
+
+.header-rightdash {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+}
+
+.notificationsdash {
+  position: relative;
+}
+
+.notification-btndash {
+  background: none;
+  border: none;
+  font-size: 1.2rem;
+  cursor: pointer;
+  position: relative;
+}
+
+.notification-badgedash {
+  position: absolute;
+  top: -5px;
+  right: -5px;
+  background-color: var(--secondarydash);
+  color: white;
+  border-radius: 50%;
+  width: 18px;
+  height: 18px;
+  font-size: 0.7rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.user-profiledash {
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+}
+
+.avatardash {
+  width: 36px;
+  height: 36px;
+  background-color: var(--primarydash);
+  color: white;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 600;
+}
+
+.usernamedash {
+  font-weight: 600;
+}
+
+/* Main Container */
+.main-containerdash {
+  display: flex;
+  flex: 1;
+}
+
+/* Sidebar Styles */
+.sidebardash {
+  width: 250px;
+  background-color: var(--darkerdash);
+  color: white;
+  padding: 1.5rem 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.nav-menudash {
+  list-style: none;
+}
+
+.nav-menudash li {
+  padding: 0.8rem 1.5rem;
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+  cursor: pointer;
+  transition: all 0.2s;
+  font-weight: 500;
+}
+
+.nav-menudash li:hover {
+  background-color: rgba(255, 255, 255, 0.1);
+}
+
+.nav-menudash li.activedash {
+  background-color: var(--primarydash);
+  border-left: 4px solid var(--primary-lightdash);
+}
+
+.nav-menudash li .icondash {
+  font-size: 1.2rem;
+}
+
+.sidebar-footerdash {
+  padding: 1rem 1.5rem;
+}
+
+.action-buttondash {
+  width: 100%;
+  background-color: var(--primary-lightdash);
+  color: white;
+  border: none;
+  padding: 0.8rem;
+  border-radius: 6px;
+  font-weight: 600;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  transition: background-color 0.2s;
+}
+
+.action-buttondash:hover {
+  background-color: #2563eb;
+}
+
+/* Content Styles */
+.contentdash {
+  flex: 1;
+  padding: 2rem;
+  overflow-y: auto;
+  background-color: #f0f2f5;
+}
+
+/* Dashboard Overview */
+.dashboard-overviewdash h2 {
+  margin-bottom: 1.5rem;
+  color: var(--darkerdash);
+}
+
+.stats-cardsdash {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1.5rem;
+  margin-bottom: 2rem;
+}
+
+.stat-carddash {
+  background-color: white;
+  border-radius: 10px;
+  padding: 1.5rem;
+  box-shadow: var(--shadowdash);
+  text-align: center;
+}
+
+.stat-carddash h3 {
+  font-size: 1rem;
+  color: var(--graydash);
+  margin-bottom: 0.8rem;
+}
+
+.stat-valuedash {
+  font-size: 2.2rem;
+  font-weight: 700;
+  color: var(--primarydash);
+  margin-bottom: 0.3rem;
+}
+
+.stat-labeldash {
+  color: var(--graydash);
+  font-size: 0.9rem;
+}
+
+.dashboard-griddash {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  grid-template-rows: auto auto;
+  gap: 1.5rem;
+}
+
+.top-performersdash, 
+.upcoming-scheduledash, 
+.training-highlightsdash, 
+.quick-actionsdash {
+  background-color: white;
+  border-radius: 10px;
+  padding: 1.5rem;
+  box-shadow: var(--shadowdash);
+}
+
+.top-performersdash h3, 
+.upcoming-scheduledash h3, 
+.training-highlightsdash h3, 
+.quick-actionsdash h3 {
+  margin-bottom: 1rem;
+  color: var(--darkerdash);
+}
+
+.performer-listdash {
+  list-style: none;
+}
+
+.performer-itemdash {
+  display: flex;
+  align-items: center;
+  padding: 0.8rem 0;
+  border-bottom: 1px solid var(--borderdash);
+}
+
+.performer-itemdash:last-child {
+  border-bottom: none;
+}
+
+.player-avatardash {
+  width: 40px;
+  height: 40px;
+  background-color: var(--primary-lightdash);
+  color: white;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 600;
+  margin-right: 1rem;
+}
+
+.player-infodash {
+  flex: 1;
+}
+
+.player-namedash {
+  font-weight: 600;
+}
+
+.player-statsdash {
+  display: flex;
+  gap: 1rem;
+  color: var(--graydash);
+  font-size: 0.9rem;
+  margin-top: 0.2rem;
+}
+
+.performance-scoredash {
+  background-color: var(--lighterdash);
+  padding: 0.3rem 0.8rem;
+  border-radius: 20px;
+  font-weight: 700;
+  color: var(--primarydash);
+}
+
+.schedule-listdash {
+  list-style: none;
+}
+
+.schedule-itemdash {
+  display: flex;
+  padding: 0.8rem 0;
+  border-bottom: 1px solid var(--borderdash);
+}
+
+.schedule-itemdash:last-child {
+  border-bottom: none;
+}
+
+.game-datedash {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background-color: var(--lighterdash);
+  border-radius: 8px;
+  padding: 0.5rem 1rem;
+  margin-right: 1rem;
+  min-width: 60px;
+}
+
+.datedash {
+  font-size: 1.5rem;
+  font-weight: 700;
+}
+
+.monthdash {
+  font-size: 0.8rem;
+  color: var(--graydash);
+}
+
+.game-detailsdash {
+  flex: 1;
+}
+
+.game-infodash {
+  display: flex;
+  gap: 1rem;
+  font-size: 0.9rem;
+  color: var(--graydash);
+  margin-bottom: 0.3rem;
+}
+
+.game-teamsdash {
+  font-weight: 600;
+  display: flex;
+  gap: 0.5rem;
+  margin-bottom: 0.3rem;
+}
+
+.opponentdash {
+  color: var(--primarydash);
+}
+
+.game-locationdash {
+  font-size: 0.9rem;
+  color: var(--graydash);
+}
+
+.highlight-containerdash {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1rem;
+}
+
+.highlight-carddash {
+  background-color: var(--lighterdash);
+  padding: 1rem;
+  border-radius: 8px;
+  border-left: 4px solid var(--primarydash);
+}
+
+.highlight-titledash {
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+}
+
+.highlight-statsdash {
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+  font-size: 0.9rem;
+  color: var(--graydash);
+}
+
+.quick-actionsdash .action-buttonsdash {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1rem;
+}
+
+.action-btndash {
+  background-color: white;
+  border: 1px solid var(--borderdash);
+  padding: 1rem;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.action-btndash:hover {
+  background-color: var(--lighterdash);
+  border-color: var(--primary-lightdash);
+}
+
+/* Team Management Styles */
+.team-managementdash .section-headerdash {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1.5rem;
+}
+
+.controlsdash {
+  display: flex;
+  gap: 1rem;
+  align-items: center;
+}
+
+.btndash {
+  padding: 0.6rem 1.2rem;
+  border-radius: 6px;
+  border: 1px solid var(--borderdash);
+  background-color: white;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.btndash:hover {
+  background-color: var(--lighterdash);
+}
+
+.btndash.primarydash {
+  background-color: var(--primarydash);
+  color: white;
+  border-color: var(--primarydash);
+}
+
+.btndash.primarydash:hover {
+  background-color: #1d4ed8;
+}
+
+.search-boxdash {
+  display: flex;
+}
+
+.search-boxdash input {
+  padding: 0.6rem;
+  border: 1px solid var(--borderdash);
+  border-radius: 6px 0 0 6px;
+  width: 200px;
+}
+
+.search-boxdash button {
+  padding: 0.6rem 1rem;
+  background-color: var(--primarydash);
+  color: white;
+  border: none;
+  border-radius: 0 6px 6px 0;
+  cursor: pointer;
+}
+
+.player-rosterdash {
+  background-color: white;
+  border-radius: 10px;
+  box-shadow: var(--shadowdash);
+  overflow: hidden;
+  margin-bottom: 2rem;
+}
+
+.roster-headerdash {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr 1fr 2fr 1fr;
+  padding: 1rem 1.5rem;
+  background-color: var(--lighterdash);
+  font-weight: 600;
+  color: var(--graydash);
+  font-size: 0.9rem;
+}
+
+.player-listdash {
+  list-style: none;
+}
+
+.player-rowdash {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr 1fr 2fr 1fr;
+  padding: 1rem 1.5rem;
+  border-bottom: 1px solid var(--borderdash);
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.player-rowdash:hover {
+  background-color: #f9fafb;
+}
+
+.player-infodash {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.player-infodash .avatardash {
+  width: 36px;
+  height: 36px;
+  background-color: var(--primary-lightdash);
+  color: white;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.progress-bardash {
+  background-color: var(--lighterdash);
+  border-radius: 20px;
+  height: 24px;
+  position: relative;
+  overflow: hidden;
+}
+
+.progress-filldash {
+  background-color: var(--successdash);
+  height: 100%;
+  border-radius: 20px;
+  position: absolute;
+  top: 0;
+  left: 0;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  padding-right: 8px;
+  color: white;
+  font-size: 0.75rem;
+  font-weight: 600;
+}
+
+.status-badgedash {
+  padding: 0.3rem 0.6rem;
+  border-radius: 20px;
+  font-size: 0.8rem;
+  font-weight: 500;
+}
+
+.status-badgedash.availabledash {
+  background-color: #dcfce7;
+  color: #166534;
+}
+
+.status-badgedash.injureddash {
+  background-color: #fee2e2;
+  color: #b91c1c;
+}
+
+.team-stats-summarydash {
+  background-color: white;
+  border-radius: 10px;
+  padding: 1.5rem;
+  box-shadow: var(--shadowdash);
+}
+
+.team-stats-summarydash h3 {
+  margin-bottom: 1rem;
+}
+
+.stats-griddash {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  gap: 1rem;
+}
+
+.stat-itemdash {
+  text-align: center;
+  padding: 1rem;
+  background-color: var(--lighterdash);
+  border-radius: 8px;
+}
+
+.stat-valuedash {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--primarydash);
+}
+
+.stat-labeldash {
+  font-size: 0.9rem;
+  color: var(--graydash);
+}
+
+/* Player Detail Styles */
+.player-detaildash .player-headerdash {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+  background-color: white;
+  padding: 1.5rem;
+  border-radius: 10px;
+  box-shadow: var(--shadowdash);
+  margin-bottom: 1.5rem;
+}
+
+.player-headerdash .player-avatardash {
+  width: 80px;
+  height: 80px;
+  font-size: 2rem;
+  background-color: var(--primarydash);
+}
+
+.player-headerdash .player-metadash {
+  display: flex;
+  gap: 1rem;
+  margin-top: 0.5rem;
+  font-size: 0.9rem;
+}
+
+.player-headerdash .player-metadash .positiondash {
+  background-color: var(--lighterdash);
+  padding: 0.3rem 0.8rem;
+  border-radius: 20px;
+  font-weight: 500;
+}
+
+.player-headerdash .player-metadash .jerseydash {
+  background-color: var(--lighterdash);
+  padding: 0.3rem 0.8rem;
+  border-radius: 20px;
+  font-weight: 600;
+}
+
+.player-headerdash .player-actionsdash {
+  margin-left: auto;
+  display: flex;
+  gap: 0.8rem;
+}
+
+.player-contentdash {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 1.5rem;
+}
+
+.player-statsdash {
+  grid-column: 1 / -1;
+}
+
+.player-statsdash .stats-griddash {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  gap: 1rem;
+}
+
+.player-notesdash {
+  background-color: white;
+  padding: 1.5rem;
+  border-radius: 10px;
+  box-shadow: var(--shadowdash);
+}
+
+.player-notesdash textarea {
+  width: 100%;
+  height: 200px;
+  padding: 1rem;
+  border: 1px solid var(--borderdash);
+  border-radius: 8px;
+  resize: none;
+  margin-bottom: 1rem;
+}
+
+.player-performancedash {
+  background-color: white;
+  padding: 1.5rem;
+  border-radius: 10px;
+  box-shadow: var(--shadowdash);
+}
+
+.performance-chartdash {
+  height: 250px;
+  display: flex;
+  flex-direction: column;
+}
+
+.chart-graphdash {
+  flex: 1;
+  display: flex;
+  align-items: flex-end;
+  gap: 10%;
+  padding: 0 2rem;
+  border-bottom: 1px solid var(--borderdash);
+}
+
+.graph-linedash {
+  width: 40px;
+  background-color: var(--primary-lightdash);
+  position: relative;
+}
+
+.graph-linedash::after {
+  content: '';
+  position: absolute;
+  top: -10px;
+  left: 0;
+  right: 0;
+  height: 6px;
+  background-color: var(--primarydash);
+  border-radius: 3px;
+}
+
+.chart-labelsdash {
+  display: flex;
+  justify-content: space-around;
+  padding: 0.5rem 2rem;
+  color: var(--graydash);
+}
+
+/* Responsive adjustments */
+@media (max-width: 1200px) {
+  .stats-cardsdash {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  
+  .dashboard-griddash {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 768px) {
+  .sidebardash {
+    width: 70px;
+  }
+  
+  .nav-menudash li span {
+    display: none;
+  }
+  
+  .headerdash {
+    flex-direction: column;
+    gap: 1rem;
+    padding: 1rem;
+  }
+  
+  .header-leftdash, .header-rightdash {
+    width: 100%;
+    justify-content: center;
+  }
+}

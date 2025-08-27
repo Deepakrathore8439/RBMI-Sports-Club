@@ -1,0 +1,226 @@
+/* src/components/Teams.css */
+.teams-container {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+  color: #333;
+}
+
+.header {
+  text-align: center;
+  margin-bottom: 30px;
+  padding: 20px;
+  background: linear-gradient(135deg, #2c3e50, #4ca1af);
+  color: white;
+  border-radius: 10px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.header h1 {
+  margin: 0;
+  font-size: 2.5rem;
+}
+
+.header p {
+  font-size: 1.1rem;
+  opacity: 0.9;
+}
+
+.controls {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  margin-bottom: 30px;
+  padding: 20px;
+  background: #f8f9fa;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+.control-group {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.control-group label {
+  font-weight: 600;
+  margin-bottom: 8px;
+  color: #2c3e50;
+}
+
+.control-group select {
+  padding: 8px 15px;
+  border-radius: 6px;
+  border: 1px solid #ddd;
+  background: white;
+  font-size: 1rem;
+  width: 180px;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.control-group select:focus {
+  outline: none;
+  border-color: #4ca1af;
+  box-shadow: 0 0 0 3px rgba(76, 161, 175, 0.2);
+}
+
+.toggle-buttons {
+  display: flex;
+  gap: 10px;
+}
+
+.toggle-buttons button {
+  padding: 8px 20px;
+  border: none;
+  border-radius: 6px;
+  background: #e9ecef;
+  color: #495057;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.toggle-buttons button:hover {
+  background: #dee2e6;
+}
+
+.toggle-buttons button.active {
+  background: #4ca1af;
+  color: white;
+}
+
+.chart-container {
+  background: white;
+  border-radius: 10px;
+  padding: 20px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  margin-bottom: 30px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 540px;
+  overflow: hidden;
+}
+
+.loader {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 15px;
+}
+
+.spinner {
+  width: 50px;
+  height: 50px;
+  border: 5px solid rgba(76, 161, 175, 0.3);
+  border-radius: 50%;
+  border-top-color: #4ca1af;
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
+
+.team-list {
+  margin-top: 30px;
+}
+
+.team-list h2 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #2c3e50;
+  border-bottom: 2px solid #4ca1af;
+  padding-bottom: 10px;
+}
+
+.team-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 20px;
+}
+
+.team-card {
+  background: white;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s, box-shadow 0.3s;
+  border-top: 4px solid;
+}
+
+.team-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.15);
+}
+
+.team-logo {
+  text-align: center;
+  padding: 20px;
+  font-size: 3rem;
+}
+
+.team-info {
+  padding: 15px;
+}
+
+.team-info h3 {
+  margin: 0 0 15px 0;
+  text-align: center;
+  color: #2c3e50;
+}
+
+.stats {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 10px;
+}
+
+.stats div {
+  display: flex;
+  justify-content: space-between;
+  padding: 5px 10px;
+  background: #f8f9fa;
+  border-radius: 4px;
+}
+
+.stats span {
+  font-weight: 600;
+  color: #4ca1af;
+}
+
+/* D3 Chart Styling */
+.chart-title {
+  font-size: 1.4rem;
+  font-weight: 600;
+  fill: #2c3e50;
+}
+
+.x-axis text, .y-axis text {
+  font-size: 12px;
+  fill: #6c757d;
+}
+
+.y-axis-label {
+  font-size: 14px;
+  font-weight: 600;
+  fill: #495057;
+}
+
+.bar {
+  transition: fill 0.3s;
+}
+
+.bar:hover {
+  opacity: 0.8;
+}
+
+.value-label {
+  font-size: 12px;
+  font-weight: 600;
+  fill: white;
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.5);
+}

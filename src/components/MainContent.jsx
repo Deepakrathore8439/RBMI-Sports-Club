@@ -1,5 +1,5 @@
 import React from 'react';
-import './MainContent.css';
+import './Styles/MainContent.css';
 
 const MainContent = () => {
   return (
@@ -8,7 +8,8 @@ const MainContent = () => {
         <div className="hero-content">
           <h1>Sport Management System</h1>
           <p>Comprehensive solution for managing teams, players, matches, and statistics</p>
-          <button className="cta-button">Get Started</button>
+          <button className="cta-button"> <a href="./Login">Get Started</a></button>
+          
         </div>
       </section>
       
